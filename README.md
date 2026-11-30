@@ -140,38 +140,6 @@ Built an ETL pipeline loading PhonePe Pulse JSON data (2018–2024) into a 9-tab
 
 ---
 
-### LeetCode Profile
-
-[![LeetCode Profile](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/aviraj_virape/)
-
-**Statistics**
-
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-275-FFA116?style=flat-square)
-![Current Rank](https://img.shields.io/badge/Current%20Rank-Top%205%25-1DB954?style=flat-square)
-![Consistency](https://img.shields.io/badge/Consistency-Active-4CAF50?style=flat-square)
-![Difficulty Focus](https://img.shields.io/badge/Difficulty%20Focus-Medium%2FHard-FF6B6B?style=flat-square)
-
-**Badges Earned**
-
-<p style="text-align: center; margin: 20px 0;">
-  <img src="50_days_badge.png" alt="50 Days Badge" width="180" style="margin: 0 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); border-radius: 8px;">
-  <img src="pandas_badge.png" alt="Introduction to Pandas Badge" width="180" style="margin: 0 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); border-radius: 8px;">
-  <img src="100_days.png" alt="100 Days Badge" width="180" style="margin: 0 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); border-radius: 8px;">
-
-</p>
-
----
-
-### LeetCode Heatmap
-
-<a href="https://leetcode.com/u/aviraj_virape/" align="center">
-  <img src="https://leetcard.jacoblin.cool/aviraj_virape?theme=dark&font=Sora&ext=heatmap&site=lc" alt="LeetCode Stats" style="width: 100%; max-width: 100%; display: block; margin: 25px auto; border-radius: 12px; border: 1px solid #30363d;">
-</a>
-
-<p align="center" style="color: #8b949e; font-size: 12px; margin-top: 15px;">52 Weeks Submission Heatmap | Last Updated — 01/05/2026</p>
-
----
-
 ## Publication
 
 Presented **"AI-Powered Reflective Mentorship"** at INMEC-2026 (1st International Conference, Keystone School of Engineering, Pune, Mar 2026)
