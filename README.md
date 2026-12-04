@@ -1,5 +1,7 @@
 # Hi, I'm Aviraj
 
+![Profile views](https://komarev.com/ghpvc/?username=aviraj1805&style=flat-square&color=0f766e)
+
 **Pune, India** | **Data Science and AI Engineer** | **B.E. AI & Data Science '27 (CGPA 9.28)** | **Ex-Founder, MahaGuru AI (COEP I2I)**
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
